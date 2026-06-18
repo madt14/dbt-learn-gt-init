@@ -1,0 +1,7 @@
+sources:
+  - name: jaffle_shop
+    database: TIL_PORTFOLIO_PROJECTS
+    schema: jaffle_shop
+    tables:
+      - name: customers
+      - name: orders
